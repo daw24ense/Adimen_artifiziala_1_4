@@ -1,0 +1,23 @@
+{
+    "name": "endik/adimen_artifiziala_1_4",
+    "autoload": {
+        "psr-4": {
+            "Endik\\AdimenArtifiziala14\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "endika98",
+            "email": "endikabmx@gmail.com"
+        }
+    ],
+    "require": {
+        "openai-php/client": "^0.18.0",
+        "guzzlehttp/guzzle": "^7.10"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
